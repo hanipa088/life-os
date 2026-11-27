@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="Личный планировщик привычек, обучения и отдыха. Данные хранятся на вашем устройстве.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>LIFE OS — мой ритм</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar"><a class="brand" href="#today" aria-label="LIFE OS, сегодня"><span class="brand-mark">L</span><span>LIFE <b>OS</b></span></a><button class="icon-button" id="installBtn" hidden aria-label="Установить приложение">↓</button></header>
+    <main id="view" tabindex="-1"></main>
+    <nav class="tabbar" aria-label="Разделы">
+      <button data-page="today" class="tab active"><span>◷</span>Сегодня</button>
+      <button data-page="schedule" class="tab"><span>▦</span>План</button>
+      <button data-page="progress" class="tab"><span>↗</span>Прогресс</button>
+      <button data-page="goals" class="tab"><span>◎</span>Цели</button>
+      <button data-page="settings" class="tab"><span>⚙</span>Ещё</button>
+    </nav>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

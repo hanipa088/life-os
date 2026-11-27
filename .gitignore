@@ -1,0 +1,13 @@
+# Private personal context
+PROFILE.md
+GOALS.md
+
+# Common generated build and dependency output
+node_modules/
+dist/
+build/
+out/
+.next/
+coverage/
+.DS_Store
+Thumbs.db
